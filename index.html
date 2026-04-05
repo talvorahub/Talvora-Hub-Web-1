@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Talvora Hub</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;700&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+
+body{
+  font-family:'Cairo', sans-serif;
+  background: linear-gradient(135deg,#020617,#0b1e3d);
+  color:#fff;
+  text-align:center;
+  overflow-x:hidden;
+}
+
+/* animated background */
+body::before{
+  content:"";
+  position:fixed;
+  width:200%;
+  height:200%;
+  background: linear-gradient(45deg,#00f0ff,#0066ff,#00f0ff);
+  opacity:0.05;
+  animation: move 20s infinite linear;
+  z-index:-1;
+}
+
+@keyframes move{
+  0%{transform:translate(0,0);}
+  50%{transform:translate(-30%,-30%);}
+  100%{transform:translate(0,0);}
+}
+
+.container{
+  max-width:1100px;
+  margin:auto;
+  padding:20px;
+}
+
+/* hero */
+header{
+  padding:100px 20px 70px;
+  animation: fadeUp 1s ease;
+}
+
+header h1{
+  font-size:3rem;
+  background: linear-gradient(90deg,#00f0ff,#00aaff);
+  -webkit-background-clip:text;
+  -webkit-text-fill-color:transparent;
+}
+
+header p{
+  margin-top:20px;
+  color:#ccc;
+  max-width:750px;
+  margin-inline:auto;
+}
+
+.tech-img{
+  width:100%;
+  max-width:500px;
+  margin:25px auto;
+  border-radius:15px;
+  box-shadow:0 0 25px rgba(0,240,255,0.4);
+}
+
+/* sections */
+section{
+  padding:70px 20px;
+  animation: fadeUp 1s ease;
+}
+
+h2{
+  color:#00f0ff;
+  margin-bottom:25px;
+}
+
+p{
+  max-width:800px;
+  margin:10px auto;
+  color:#ccc;
+  line-height:1.7;
+}
+
+/* grid */
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:25px;
+  margin-top:30px;
+}
+
+/* cards */
+.card{
+  background: rgba(255,255,255,0.05);
+  padding:25px;
+  border-radius:15px;
+  backdrop-filter:blur(10px);
+  border:1px solid rgba(255,255,255,0.1);
+  transition:0.4s;
+}
+
+.card:hover{
+  transform:translateY(-10px) scale(1.02);
+  box-shadow:0 0 25px rgba(0,240,255,0.4);
+}
+
+.card img{
+  width:60px;
+  margin-bottom:15px;
+}
+
+.card h3{
+  color:#00f0ff;
+  margin-bottom:10px;
+}
+
+.card a{
+  display:inline-block;
+  margin-top:15px;
+  padding:10px 20px;
+  background: linear-gradient(90deg,#00bfff,#007bff);
+  border-radius:8px;
+  color:#fff;
+  font-weight:bold;
+  text-decoration:none;
+  transition:0.3s;
+  box-shadow:0 0 10px rgba(0,191,255,0.4);
+}
+
+.card a:hover{
+  transform:scale(1.1);
+  box-shadow:0 0 20px rgba(0,191,255,0.8);
+}
+
+/* CTA */
+.cta a{
+  display:inline-block;
+  padding:15px 35px;
+  background:linear-gradient(90deg,#00f0ff,#0077ff);
+  border-radius:10px;
+  margin-top:20px;
+  color:#fff;
+  font-weight:bold;
+  transition:0.3s;
+  box-shadow:0 0 20px rgba(0,240,255,0.5);
+}
+
+.cta a:hover{
+  transform:scale(1.08);
+  box-shadow:0 0 30px rgba(0,240,255,0.8);
+}
+
+/* animation */
+@keyframes fadeUp{
+  from{opacity:0;transform:translateY(40px);}
+  to{opacity:1;transform:translateY(0);}
+}
+
+/* mobile */
+@media(max-width:600px){
+  header h1{font-size:2.2rem;}
+  h2{font-size:1.6rem;}
+}
+
+footer{
+  margin-top:60px;
+  padding:30px;
+  color:#aaa;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<header>
+  <h1>Talvora Hub</h1>
+  <p>
+    لو عايز تدخل عالم التكنولوجيا وسوق العمل الحقيقي، فالمكان هنا.  
+    Talvora Hub مش مجرد مجتمع، ده بداية طريقك علشان تبني مهاراتك،
+    تطبق بإيدك، وتبقى جاهز لأي فرصة قدامك.
+  </p>
+
+  <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c" class="tech-img">
+</header>
+
+<section>
+  <h2>احنا مين؟</h2>
+  <p>
+    Talvora Hub هو مجتمع تعليمي عملي هدفه إنه يساعد الشباب يدخلوا عالم التكنولوجيا
+    وسوق العمل بشكل احترافي. إحنا مش بنقدم محتوى نظري بس، لكن بنركز على التطبيق
+    العملي والتجربة الحقيقية اللي بتخليك تكتسب خبرة فعلية.  
+    من خلال التحديات، المشاريع، والتفاعل مع ناس عندها نفس الشغف،
+    هتقدر تطور نفسك وتبني Portfolio قوي يفتح لك أبواب كتير في المستقبل.
+  </p>
+</section>
+
+<section>
+  <h2>المجالات</h2>
+
+  <div class="grid">
+
+    <div class="card">
+      <img src="https://img.icons8.com/fluency/96/marketing.png"/>
+      <h3>Marketing</h3>
+      <p>هتتعلم أساسيات التسويق الرقمي، وفهم الجمهور، وصناعة محتوى قوي، واستراتيجيات Growth لتطوير أي مشروع.</p>
+    </div>
+
+    <div class="card">
+      <img src="https://img.icons8.com/fluency/96/conference.png"/>
+      <h3>PR</h3>
+      <p>بناء علاقات قوية، إدارة صورة البراند، تنظيم Events وNetworking لفتح فرص حقيقية.</p>
+    </div>
+
+    <div class="card">
+      <img src="https://img.icons8.com/fluency/96/design.png"/>
+      <h3>Graphic Design</h3>
+      <p>تصميم احترافي، اختيار ألوان وخطوط، وإنشاء هوية بصرية قوية للبراند أو المشاريع الخاصة بك.</p>
+    </div>
+
+    <div class="card">
+      <img src="https://img.icons8.com/fluency/96/group.png"/>
+      <h3>HR</h3>
+      <p>إدارة الموارد البشرية، اختيار المواهب، بناء فرق قوية، ومتابعة الأداء لتحقيق نتائج ممتازة.</p>
+    </div>
+
+    <div class="card">
+      <img src="https://img.icons8.com/fluency/96/linkedin.png"/>
+      <h3>Personal Branding</h3>
+      <p>بناء اسمك على LinkedIn، كتابة Bio جذاب، ونشر محتوى يوضح خبرتك ويجذب فرص حقيقية.</p>
+    </div>
+
+  </div>
+</section>
+
+<section>
+  <h2>التطبيق العملي</h2>
+  <p>
+    التعلم الحقيقي بيكون بالتطبيق، علشان كده بنقدم تحديات أسبوعية
+    ومشاريع عملية تساعدك تطبق كل اللي اتعلمته بإيدك.
+  </p>
+
+  <div class="grid">
+    <div class="card">كتابة خطط تسويقية حقيقية</div>
+    <div class="card">تصميم بوستات وإعلانات</div>
+    <div class="card">تطوير LinkedIn Profile</div>
+    <div class="card">تنفيذ Mini Projects</div>
+    <div class="card">الحصول على Feedback مباشر</div>
+  </div>
+</section>
+
+<section>
+  <h2>الفئة المستهدفة 🎯</h2>
+  <p>
+    Talvora Hub موجه لأي شخص عنده شغف يدخل عالم التكنولوجيا
+    ويطور نفسه بشكل حقيقي.  
+    لو إنت عندك 17 سنة أو أكثر، وعايز تبدأ كارير، تتعلم مهارات جديدة،
+    أو تبقى جاهز لسوق العمل، فالمجتمع ده معمول علشانك.
+  </p>
+</section>
+
+<section>
+  <h2>رؤيتنا 🚀</h2>
+  <p>
+    هدفنا إننا نكون من أكبر المجتمعات اللي بتساعد الشباب يدخلوا
+    مجال التكنولوجيا بثقة، ويحولوا مهاراتهم لفرص حقيقية.
+  </p>
+</section>
+
+<section>
+  <h2>تابعنا على السوشيال 🌐</h2>
+
+  <div class="grid">
+
+    <div class="card">
+      <h3>Facebook 🤩</h3>
+      <p>تابع كل جديد وأنشطتنا وأحدث الفرص.</p>
+      <a href="https://m.facebook.com/story.php?story_fbid=pfbid0MxALcB2rjTeL2PWABUEaGfCKcx9XXphSQJFhxiemy187oDHxyyirH2qB19E1AMvTl&id=61578801975322&mibextid=wwXIfr" target="_blank">Open Account</a>
+    </div>
+
+    <div class="card">
+      <h3>Instagram 🔥</h3>
+      <p>شوف المحتوى البصري والتحديثات.</p>
+      <a href="https://www.instagram.com/p/DWt3K18Ch9g/?utm_source=ig_web_copy_link" target="_blank">Open Account</a>
+    </div>
+
+    <div class="card">
+      <h3>LinkedIn ✋</h3>
+      <p>تابع الفرص والمحتوى الاحترافي.</p>
+      <a href="https://www.linkedin.com/posts/talvorahub_wait-dont-scroll-yet-how-many-times-share-7446243532341764096-EXZl?utm_source=share&utm_medium=member_ios&rcm=ACoAAFtMY8MBauchL-RUB88CSWSqpGQW2Lw_w1E" target="_blank">Open Account</a>
+    </div>
+
+    <div class="card">
+      <h3>X 👀</h3>
+      <p>تابع الأخبار السريعة والتحديثات.</p>
+      <a href="https://x.com/talvora67086/status/2040479910175576426?s=46" target="_blank">Open Account</a>
+    </div>
+
+  </div>
+</section>
+
+<section class="cta">
+  <h2>ابدأ رحلتك دلوقتي</h2>
+  <a href="https://forms.gle/sCenS8B3Y9MJdMFn9">Join Talvora Hub</a>
+</section>
+
+<footer>
+  © 2026 Talvora Hub - All Rights Reserved
+</footer>
+
+</div>
+
+</body>
+</html>
